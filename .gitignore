@@ -1,0 +1,58 @@
+# Build results
+**/[Bb]in/
+**/[Oo]bj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# ASP.NET Core
+**/appsettings.*.json
+!**/appsettings.json
+!**/appsettings.Development.json
+**/wwwroot/lib/
+
+# EF Core / SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# NuGet
+**/packages/
+*.nupkg
+
+# dotnet tool restore
+.dotnet/
+
+# Coverage
+coverage/
+coverage.*
+*.opencover.xml
+
+# Publish outputs
+**/publish/
+**/out/
+
+# User secrets (local only)
+secrets.json
